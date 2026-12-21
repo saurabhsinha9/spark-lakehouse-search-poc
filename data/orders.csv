@@ -1,0 +1,5 @@
+order_id,customer_id,customer_name,city,product,quantity,unit_price,order_date
+1001,C001,Asha,Patna,Laptop,1,65000,2026-10-01
+1002,C002,Ravi,Bengaluru,Mouse,2,700,2026-10-02
+1003,C001,Asha,Patna,Keyboard,1,1800,2026-10-03
+1004,C003,Neha,Delhi,Monitor,1,12000,2026-10-03
